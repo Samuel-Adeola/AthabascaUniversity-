@@ -1,35 +1,9 @@
-# Information security in AI-enabled manufacturing
 
-A factory receives a digitally signed recipe for the wrong batch. The signature checks out. **What should stop the line from making the wrong product?**
 
-This research review examines how manufacturers can verify who issued an instruction, whether it fits the job and who approved its release. It draws on industrial security guidance, published research and company disclosures. The scenarios illustrate design decisions. They do not represent a live deployment or measured plant performance.
+## Project Title: **Defining Information Security for the Manufacturing Sector in the Era of Artificial Intelligence**
 
-## From a signed recipe to a production decision
 
-```mermaid
-flowchart TD
-    A["Receive signed recipe"] --> B{"Trusted signer and valid signature?"}
-    B -->|No| E["Hold for review"]
-    B -->|Yes| C{"Matches approved order, material and machine?"}
-    C -->|No| E
-    C -->|Yes| D{"Required approval recorded?"}
-    D -->|No| E
-    D -->|Yes| F["Release recipe and log decision"]
-```
-
-*Conceptual workflow for a high-consequence change. AI monitoring can flag unusual activity for investigation. Engineering checks and authorization govern release.*
-
-## What the incidents suggest testing
-
-| Case | Operational problem | Question for a recovery exercise |
-| --- | --- | --- |
-| [Norsk Hydro](#71-norsk-hydro-2019) | Teams relied on manual procedures during recovery. | Which tasks can operators safely perform offline? |
-| [Merck](#72-merck-and-notpetya-2017) | Disruption affected manufacturing, research and sales. | Which shared services could prevent several sites from fulfilling orders? |
-| [Clorox](#73-clorox-2023) | Manual order processing reduced throughput. | How long will it take to clear the backlog and verify every order? |
-
-**Worked example.** At 100 incoming orders per hour and manual capacity of 60, a four-hour outage leaves 160 orders waiting. After restoration, capacity of 120 per hour clears only 20 extra orders each hour. The backlog takes another **eight hours** to clear. These numbers are hypothetical.
-
-## Navigate the report
+## Table of Contents
 
 - [1. Introduction](#1-introduction)
 - [2. Sector Overview: The Connected Manufacturing Environment](#2-sector-overview-the-connected-manufacturing-environment)
@@ -44,7 +18,6 @@ flowchart TD
 
 ---
 
-**Defining Information Security for the Manufacturing Sector in the Era of Artificial Intelligence**
 
 ## Abstract
 
